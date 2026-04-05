@@ -1,0 +1,22 @@
+[
+  {"model":"blogApp.post","pk":1,"fields":{"title":"Getting Started with Python","content":"Python is beginner-friendly and powerful.","author":1}},
+  {"model":"blogApp.post","pk":2,"fields":{"title":"Understanding Django","content":"Django helps build secure web apps fast.","author":2}},
+  {"model":"blogApp.post","pk":3,"fields":{"title":"JavaScript Basics","content":"JS adds interactivity to websites.","author":3}},
+  {"model":"blogApp.post","pk":4,"fields":{"title":"Top Python Libraries","content":"NumPy, Pandas, Matplotlib are essential. ","author":1}},
+  {"model":"blogApp.post","pk":5,"fields":{"title":"What is REST API","content":"REST APIs connect frontend and backend.","author":2}},
+  {"model":"blogApp.post","pk":6,"fields":{"title":"HTML vs CSS","content":"HTML structures, CSS styles.","author":3}},
+  {"model":"blogApp.post","pk":7,"fields":{"title":"OOP in Python","content":"Classes and objects make code reusable.","author":1}},
+  {"model":"blogApp.post","pk":8,"fields":{"title":"Databases Explained","content":"Databases store structured data.","author":2}},
+  {"model":"blogApp.post","pk":9,"fields":{"title":"Git Basics","content":"Version control is essential.","author":3}},
+  {"model":"blogApp.post","pk":10,"fields":{"title":"Backend Development","content":"Handles server logic and DB.","author":1}},
+  {"model":"blogApp.post","pk":11,"fields":{"title":"Frontend Development","content":"Focuses on UI/UX.","author":2}},
+  {"model":"blogApp.post","pk":12,"fields":{"title":"Django vs Flask","content":"Django is full, Flask is minimal.","author":3}},
+  {"model":"blogApp.post","pk":13,"fields":{"title":"Machine Learning Intro","content":"ML learns from data.","author":1}},
+  {"model":"blogApp.post","pk":14,"fields":{"title":"Data Science with Python","content":"Python dominates data science.","author":2}},
+  {"model":"blogApp.post","pk":15,"fields":{"title":"What is Algorithm","content":"Step-by-step problem solving.","author":3}},
+  {"model":"blogApp.post","pk":16,"fields":{"title":"Data Structures","content":"Arrays, stacks, queues explained.","author":1}},
+  {"model":"blogApp.post","pk":17,"fields":{"title":"CSS Flexbox","content":"Build responsive layouts easily.","author":2}},
+  {"model":"blogApp.post","pk":18,"fields":{"title":"Debugging Tips","content":"Read errors carefully.","author":3}},
+  {"model":"blogApp.post","pk":19,"fields":{"title":"Cloud Computing","content":"Access data over internet.","author":1}},
+  {"model":"blogApp.post","pk":20,"fields":{"title":"Future of Programming","content":"AI is shaping the future.","author":2}}
+]
